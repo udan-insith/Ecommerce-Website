@@ -1,0 +1,56 @@
+@import url(https://fonts.googleapis.com/css?family=Raleway:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+/* Basic Reset */
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/* Body styles */
+body {
+  background: #ffd19c;
+}
+
+/* header */
+header {
+  width: 100%;
+  height: 8rem;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 2.9rem 0.2rem;
+  list-style: none;
+}
+
+.nav-links {
+  position: relative;
+  text-decoration: none;
+  color: #3f2d00;
+  font-family: "Raleway", sans-serif;
+  font-weight: 500;
+  font-size: 1.5rem;
+}
+
+.nav-links::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 110%;
+  height: 3px;
+  background: #492700;
+
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 250ms linear;
+}
+
+.nav-links:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
